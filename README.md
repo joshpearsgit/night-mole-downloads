@@ -1,4 +1,9 @@
-# Night Mole
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="wordmark-on-dark.png">
+    <img src="wordmark-on-light.png" alt="Night Mole" width="300">
+  </picture>
+</h1>
 
 A Mac app that practices trading new Solana coins with pretend money.
 
